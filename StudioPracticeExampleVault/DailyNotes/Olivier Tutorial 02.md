@@ -13,7 +13,7 @@ As the project developed, I eventually decided that the audience would take on t
 The audience does not need to make any sound or perform any deliberate movements. Their presence itself becomes a disturbance. The longer they stay in front of the installation, the more distorted the sound and visuals become.
 
 After defining the role of the audience, I gradually removed specific narrative elements, such as the hospital door and footage of piano playing. I wanted to use abstract sound and visuals to communicate the psychological pressure and changes in perception that I experienced at the time.
-![[Pasted image 20261221184642.png]]
+![Pasted image 20261221184642.png](../../Pasted%20image%2020261221184642.png)
 Figure 1. Further development of the Max/MSP patch, including pitch range control, disturbance intensity and OSC communication with TouchDesigner.
-![[Pasted image 20261221190012.png]]
+![Pasted image 20261221190012.png](../../Pasted%20image%2020261221190012.png)
 Figure 2. Film still from _The Piano Teacher_ (2001), directed by Michael Haneke.

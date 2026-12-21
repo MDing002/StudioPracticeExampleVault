@@ -13,7 +13,7 @@ I designed the presence of the audience as a form of external disturbance. By si
 This interactive approach continues my initial exploration of personal experiences and attempts to translate abstract psychological feelings into tangible sensory experiences.
 
 I then began testing the camera detection range, the distance between the audience and the installation, interaction trigger conditions, audiovisual synchronisation, and the spatial arrangement of the projection and sound equipment in preparation for the WIP Show.
-![[Pasted image 20261220181747.png]]
+![Pasted image 20261220181747.png](../../Pasted%20image%2020261220181747.png)
 **Figure 1.** Installation setup process for OVERWOUND, including the projector, speakers and spatial arrangement.
-![[Pasted image 20261220181754.png]]
+![Pasted image 20261220181754.png](../../Pasted%20image%2020261220181754.png)
 **Figure 2.** Audience interaction with OVERWOUND during the WIP Show, experiencing real-time audiovisual changes.
