@@ -79,16 +79,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "StudioPracticeExampleVault/DailyNotes/2026-12 - Creative Journal.md",
+                "file": "StudioPracticeExampleVault/DailyNotes/Olivier Tutorial 02.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12 - Creative Journal"
+              "title": "Olivier Tutorial 02"
+            }
+          },
+          {
+            "id": "9a3910402e689adf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "StudioPracticeExampleVault/DailyNotes/Prototype.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Prototype"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -252,12 +266,14 @@
       "bases:新建数据库": false
     }
   },
-  "active": "abb72f61f17f3d6f",
+  "active": "9a3910402e689adf",
   "lastOpenFiles": [
+    "Pasted image 20261221192246.png",
+    "StudioPracticeExampleVault/DailyNotes/Prototype.md",
     "StudioPracticeExampleVault/DailyNotes/Olivier Tutorial 02.md",
     "StudioPracticeExampleVault/DailyNotes/Olivier Tutorial 01.md",
-    "Pasted image 20261221190012.png",
     "StudioPracticeExampleVault/DailyNotes/2026-12 - Creative Journal.md",
+    "Pasted image 20261221190012.png",
     "StudioPracticeExampleVault/DailyNotes/2026-11 - Creative Journal.md",
     "StudioPracticeExampleVault/DailyNotes/2026-10 - Creative Journal.md",
     "StudioPracticeExampleVault/FeedbackNotes/23.09.26 Example.md",
